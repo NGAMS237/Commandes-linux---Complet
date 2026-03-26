@@ -324,7 +324,19 @@ TAB        # auto-complétion
 ```bash
 sudo apt install htop curl git net-tools nmap tcpdump
 ```
+🔴 . Éteindre Debian
+Commandes principales
+sudo shutdown now        # arrêt immédiat
+sudo poweroff            # arrêt direct
+sudo systemctl poweroff  # méthode systemd
+Exemple
+sudo shutdown +5   # éteint dans 5 minutes
 
+
+
+ . Redémarrer le système
+sudo reboot
+sudo systemctl reboot
 ---
 
 # 🎯 OBJECTIF
